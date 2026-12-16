@@ -54,8 +54,8 @@ description='''A Create drawbridge (plain or fortified) across the river of a ri
     side="BOTH"
 
 [[dependencies.${mod_id}]]
-    modId="tradewindlib"
+    modId="tradewind_lib"
     type="required"
-    versionRange="[0.3.0,)"
+    versionRange="[0.4.0,)"
     ordering="NONE"
     side="BOTH"

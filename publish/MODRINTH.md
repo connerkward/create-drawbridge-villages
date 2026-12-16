@@ -13,27 +13,23 @@ Field values for the project and version forms (the upload script reads `publish
 
 A river town with a drawbridge that really lifts.
 
-**Create: Drawbridge Villages** lets river towns from River and Canal Villages build a Create drawbridge across their river at the centre street. The bridge is powered by the large water wheel of the watermill on the bank, and the mod wires up its Create bearings and gearshifts when the town is built.
+**Create: Drawbridge Villages** lets river towns build a Create drawbridge across their river at the centre street. The water wheel on the bank turns it, so the bridge goes up and down under the town's own power, with no redstone clock in sight.
 
-## Features
-- **Plain or fortified.** Both kinds of drawbridge.
-- **Powered by the river.** The wheel from [Create: WaterWheel Villages](https://modrinth.com/mod/create-waterwheel-villages) turns the drawbridge; no redstone clock needed.
-- **Falls back to stone.** With this mod off, or the config switched off, a river town gets a fixed stone bridge instead.
-- **Old worlds load.** The bridge piece keeps its id `tradewind_canal_villages:drawbridge`.
+<!-- gallery -->
+
+## What it adds
+- **Plain or fortified.** Two kinds of drawbridge, from a simple span to a gatehouse.
+- **Powered by the river.** The wheel from [Create: WaterWheel Villages](https://modrinth.com/mod/create-waterwheel-villages) drives it.
+- **Set up for you.** The Create parts are wired up when the town is built, so you walk up to a working bridge.
+- **A stone bridge as a fallback.** If you switch it off in the config, river towns get a fixed stone bridge instead.
+
+## Getting started
+It just happens as you explore. Find a river town with a mill and a bridge across the water. It only appears in newly generated chunks.
+
+## Works with
+- **Create: WaterWheel Villages:** required; its wheel powers the bridge.
+- **River and Canal Villages:** the towns that get the bridge.
+- **Create:** the bearings and gearshifts behind it.
 
 ## Requirements
-- Minecraft 1.21.1, NeoForge.
-- [Create](https://modrinth.com/mod/create) 6.0 or newer.
-- [Lithostitched](https://modrinth.com/mod/lithostitched) 1.8 or newer.
-- [Tradewind Lib](https://modrinth.com/mod/tradewind-lib) 0.3.0 or newer.
-- [River and Canal Villages](https://modrinth.com/mod/river-and-canal-villages) 0.6.0 or newer.
-- [Create: WaterWheel Villages](https://modrinth.com/mod/create-waterwheel-villages) 1.0.0 or newer.
-- Install on the server (and on a client that joins a singleplayer world). New chunks only.
-
-## Config
-`config/tradewind_drawbridge_villages-common.toml`
-- `drawbridge` (default `true`): let generated river towns build a Create drawbridge; `false` gives them a fixed stone bridge.
-
-## Good to know
-- The bridge geometry stays in River and Canal Villages (shared with its stone, covered and timber bridges); this mod switches the Create kinds on and runs the Create commissioning.
-- Split out of River and Canal Villages 0.4.0; the `drawbridge` key moved here with its name.
+Minecraft 1.21.1 and NeoForge, plus [Create](https://modrinth.com/mod/create) 6.0 or newer, [Lithostitched](https://modrinth.com/mod/lithostitched), [Tradewind Lib](https://modrinth.com/mod/tradewind-lib), [River and Canal Villages](https://modrinth.com/mod/river-and-canal-villages) and [Create: WaterWheel Villages](https://modrinth.com/mod/create-waterwheel-villages). Install on the server, and on any client that plays singleplayer.

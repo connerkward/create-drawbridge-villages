@@ -2,6 +2,11 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Jar name: `create-drawbridge-villages-neoforge-1.21.1-<version>.jar`.
 
+## [1.0.2]
+
+### Changed
+- Needs Tradewind Lib 0.4.0 (its mod id is now `tradewind_lib`) and River and Canal Villages 0.7.1. Built and tested against both.
+
 ## [1.0.1]
 
 First public release. Split out of River and Canal Villages (then Tradewind: Canal Towns) 0.4.0 into its own mod; mod id `tradewind_drawbridge_villages`.
