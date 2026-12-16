@@ -22,6 +22,7 @@ A river town with a drawbridge that really lifts.
 - **Powered by the river.** The wheel from [Create: WaterWheel Villages](https://modrinth.com/mod/create-waterwheel-villages) drives it.
 - **Set up for you.** The Create parts are wired up when the town is built, so you walk up to a working bridge.
 - **A stone bridge as a fallback.** If you switch it off in the config, river towns get a fixed stone bridge instead.
+- **Razed towns and the drawbridge.** In a razed river town the drawbridge is gone by default; one switch in the config keeps it working and whole.
 
 ## Getting started
 It just happens as you explore. Find a river town with a mill and a bridge across the water. It only appears in newly generated chunks.

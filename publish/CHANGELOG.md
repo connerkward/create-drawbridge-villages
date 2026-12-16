@@ -2,6 +2,11 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Jar name: `create-drawbridge-villages-neoforge-1.21.1-<version>.jar`.
 
+## [1.0.3]
+
+### Added
+- `razedDrawbridge` (default true): in a razed river town the drawbridge is built as a ruin of itself: charred, collapsed to stumps by the water, no leaf, no working parts. With it off the town keeps its intact, working drawbridge even when razed. Needs Tradewind Lib 0.5.0 and River and Canal Villages 0.7.2.
+
 ## [1.0.2]
 
 ### Changed

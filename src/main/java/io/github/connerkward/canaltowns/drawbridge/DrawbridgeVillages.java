@@ -23,11 +23,16 @@ public final class DrawbridgeVillages {
             .comment("Let generated river towns build a Create drawbridge (plain or fortified) across the river at the centre street, powered",
                      "by a large-water-wheel watermill on the bank (needs Create). false = their bridge is a fixed stone one instead.")
             .define("drawbridge", true);
+    public static final ModConfigSpec.BooleanValue RAZED = B
+            .comment("Razed towns (Tradewind Lib): false = a razed river town keeps its working drawbridge intact.",
+                     "true = in a razed town the drawbridge is built as a ruin of itself (charred, collapsed, no leaf, no Create parts).")
+            .define("razedDrawbridge", true);
     static final ModConfigSpec SPEC = B.build();
 
     public DrawbridgeVillages(IEventBus modBus, ModContainer container) {
         container.registerConfig(ModConfig.Type.COMMON, SPEC);
         TownAddons.registerDrawbridges(DRAWBRIDGE_ON::get);
+        TownAddons.registerDrawbridgeRazed(RAZED::get);
         NeoForge.EVENT_BUS.register(DrawbridgeLink.class);
     }
 }
