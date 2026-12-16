@@ -1,0 +1,1 @@
+Drop the compile-only host jars here (not tracked): River and Canal Villages `canal-towns-neoforge-1.21.1-<version>.jar` and Tradewind Lib `tradewind-lib-neoforge-1.21.1-<version>.jar`; versions as in `gradle.properties`.

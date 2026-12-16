@@ -1,0 +1,64 @@
+{
+  "mod_id": "tradewind_drawbridge_villages",
+  "display_name": "Create: Drawbridge Villages",
+  "slug": "create-drawbridge-villages",
+  "summary": "A working Create drawbridge, plain or fortified, across the river of a river town, powered by the watermill on the bank. Add-on to River and Canal Villages and Create: WaterWheel Villages.",
+  "license_id": "MIT",
+  "version_from": "gradle.properties",
+  "jar": "build/libs/create-drawbridge-villages-neoforge-1.21.1-{version}.jar",
+  "client_side": "optional",
+  "server_side": "required",
+  "modrinth_categories": [
+    "worldgen"
+  ],
+  "curseforge_categories": [
+    "Map and Information"
+  ],
+  "dependencies": [
+    {
+      "name": "Create",
+      "modrinth": "create",
+      "type": "required"
+    },
+    {
+      "name": "Lithostitched",
+      "modrinth": "lithostitched",
+      "type": "required"
+    },
+    {
+      "name": "Tradewind Lib",
+      "modrinth": "tradewind-lib",
+      "type": "required"
+    },
+    {
+      "name": "River and Canal Villages",
+      "modrinth": "river-and-canal-villages",
+      "type": "required"
+    },
+    {
+      "name": "Create: WaterWheel Villages",
+      "modrinth": "create-waterwheel-villages",
+      "type": "required"
+    }
+  ],
+  "links": {
+    "source": "https://github.com/connerkward/create-drawbridge-villages",
+    "issues": "https://github.com/connerkward/create-drawbridge-villages/issues"
+  },
+  "listing": {
+    "modrinth": "publish/MODRINTH.md",
+    "changelog": "publish/CHANGELOG.md",
+    "icon": "publish/icon.png",
+    "banner": "publish/banner.png"
+  },
+  "gallery": [],
+  "export": {
+    "exclude": [
+      "build/**",
+      "run/**",
+      ".gradle/**",
+      "logs/**"
+    ],
+    "jar_exclude": []
+  }
+}

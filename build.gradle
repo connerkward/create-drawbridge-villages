@@ -1,0 +1,57 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.149'
+}
+
+version = mod_version
+group = 'io.github.connerkward.canaltowns.drawbridge'
+base { archivesName = 'create-drawbridge-villages-neoforge-1.21.1' }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    version = project.neo_version
+    runs {
+        server {
+            server()
+            programArgument '--nogui'
+        }
+    }
+    mods {
+        "${mod_id}" { sourceSet(sourceSets.main) }
+    }
+}
+
+var generateModMetadata = tasks.register('generateModMetadata', ProcessResources) {
+    var replaceProperties = [
+            minecraft_version: minecraft_version, neo_version: neo_version,
+            mod_id: mod_id, mod_version: mod_version
+    ]
+    inputs.properties replaceProperties
+    expand replaceProperties
+    from 'src/main/templates'
+    into 'build/generated/sources/modMetadata'
+}
+sourceSets.main.resources.srcDir generateModMetadata
+neoForge.ideSyncTask generateModMetadata
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+// The host mods are compile-only dependencies, taken from jars in libs/ (not tracked): the jars of River and Canal Villages and
+// Tradewind Lib from Modrinth, named as below (see libs/README.md). Both are required at runtime.
+def canalJar = file("libs/canal-towns-neoforge-1.21.1-${canaltowns_version}.jar")
+def libJar = file("libs/tradewind-lib-neoforge-1.21.1-${lib_version}.jar")
+
+dependencies {
+    compileOnly files(canalJar)
+    compileOnly files(libJar)
+    testImplementation files(libJar)
+    testImplementation files(canalJar)
+    testImplementation "org.junit.jupiter:junit-jupiter:5.10.2"
+    testRuntimeOnly "org.junit.platform:junit-platform-launcher:1.10.2"
+}
+sourceSets.test.compileClasspath += sourceSets.main.compileClasspath
+sourceSets.test.runtimeClasspath += sourceSets.main.compileClasspath
+tasks.named("test", Test) { useJUnitPlatform() }
+
+tasks.named("jar") { from("LICENSE") }
